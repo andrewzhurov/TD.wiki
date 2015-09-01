@@ -1,4 +1,4 @@
-There is tech things : how it's implemented right now and what wanna be.   
+There is tech things : how it's implemented right now(logic) and what wanna be.   
 
 _A little preface._   
 Like everyone, who think up some program product, I got time, when I take new ideas about what is my thing could be. But, how it often happens, those ideas are more difficult to realize, that previous one.
