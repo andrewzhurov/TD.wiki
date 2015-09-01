@@ -40,4 +40,4 @@ That was major changes.
 And, for last, there is idea, but its realization not thought up at all - shows some kind of multimedia, that user would understand (checking his lexicon for it).
 
 
-Ok, if you've done with it, you could become a part of developing process, first version right here, and it's already in progress :smiling_imp: 
+Ok, that's all. If you've done with it, you could become a part of developing process, first version right here, and it's already in progress :smiling_imp: 
