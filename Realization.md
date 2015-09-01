@@ -37,5 +37,7 @@ Same graph we'd use to our sorting, that now more seems at "choosing" elements t
 That was major changes.   
 4) Maybe adding nice UI.   
 
+And, for last, there is idea, but its realization not thought up at all - shows some kind of multimedia, that user would understand (checking his lexicon for it).
+
 
 Ok, if you've done with it, you could become a part of developing process, first version right here, and it's already in progress :smiling_imp: 
