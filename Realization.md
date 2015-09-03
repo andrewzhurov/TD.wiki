@@ -4,9 +4,10 @@ _A little preface._
 Like everyone, who think up some program product, I got time, when I take new ideas about what is my thing could be. But, how it often happens, those ideas are more difficult to realize, that previous one.
 
 Am I trying to say, that here will be several versions of program with different features?     
-That's right. There are two version. For beginning we're implementing simplest things, then the more difficult ones.   
+That's right. There are two version. For beginning we're implementing simplest things, then the more difficult ones.
+***   
 
-Let's speak about first version!   
+_Let's speak about first version!   _
 **What it'll be doing ?**   
 The one and simple: it'll be showing to us table of words on language A and their translations to language B, with few translation variants. And that's all.   
 
@@ -20,12 +21,12 @@ The program's main goal - show to us translated words. So, then it need somehow 
 About 1: Any kind of text information will be ok for us. We just taking words from it.   
 About 2: I guess, Google Translate is ok, I found library with its api.   
 About 3: Console output is enough.   
-As you can see, there is nothing difficult. Work's going right now, you could    
+As you can see, there is nothing difficult.   
    
    
 **Don't forget still, there is second version ?   **
-The second'll be more complicated.   
-As you maybe remember from Introduction, here'll several goals. First goal'll be from our first version - showing tables of words, so simple. But inside here is serious changes:   
+The second will be more complicated.   
+As you maybe remember from Introduction, here'll several goals. First goal'll be from our first version - showing tables of words, sounds easy. But inside here is serious changes:   
 1) Still taking words from text.   
 2) Still getting their translations.   
 Now our word, central element of program, has more complicated structure - it has common word's parameters from different languages (like division to classes: verb, adjective etc.) :stuck_out_tongue_winking_eye:   
@@ -37,7 +38,7 @@ Same graph we'd use to our sorting, that now more seems at "choosing" elements t
 That was major changes.   
 4) Maybe adding nice UI.   
 
-And, for last, there is idea, but its realization not thought up at all - shows some kind of multimedia, that user would understand (checking his lexicon for it).
+And, for last, there is idea, but its realization not thought up at all - shows some kind of multimedia, that he could check out, understanding (checking his lexicon for it).
 
 
 Ok, that's all. If you've done with it, you could become a part of developing process, first version right here, and it's already in progress :smiling_imp: 
