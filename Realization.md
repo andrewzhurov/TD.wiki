@@ -7,7 +7,7 @@ Am I trying to say, that here will be several versions of program with different
 That's right. There are two version. For beginning we're implementing simplest things, then the more difficult ones.
 ***   
 
-_Let's speak about first version!   _
+_Let's speak about first version!_   
 **What it'll be doing ?**   
 The one and simple: it'll be showing to us table of words on language A and their translations to language B, with few translation variants. And that's all.   
 
