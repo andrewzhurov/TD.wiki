@@ -1,7 +1,7 @@
 There is tech things : how it's implemented right now(logic) and what wanna be.   
 
 _A little preface._   
-Like everyone, who think up some program product, I got time, when I take new ideas about what is my thing could be. But, how it often happens, those ideas are more difficult to realize, that previous one.
+Like everyone, who think up some program product, I had time, when I make up new ideas about what my program could be/do. But, how it often happens, those ideas are more difficult to realize, that previous one.
 
 Am I trying to say, that here will be several versions of program with different features?     
 That's right. There are two version. For beginning we're implementing simplest things, then the more difficult ones.
@@ -29,9 +29,9 @@ The second will be more complicated.
 As you maybe remember from Introduction, here'll several goals. First goal'll be from our first version - showing tables of words, sounds easy. But inside here is serious changes:   
 1) Still taking words from text.   
 2) Still getting their translations.   
-Now our word, central element of program, has more complicated structure - it has common word's parameters from different languages (like division to classes: verb, adjective etc.) :stuck_out_tongue_winking_eye:   
+Now our word, central element of our program, has more complicated structure - it has common word's parameters from different languages (like division to classes: verb, adjective etc.) :stuck_out_tongue_winking_eye:   
 3) That allows us to have really cool sorting.   
-And, because now all gotten words stored and we have their "learning status", our sorting could be really awesome!  
+And, because now all gotten words stored and we have their "learning status"(another one new thing), our sorting could be really awesome!  
 Also there should be more advanced way to store sense's relations.   
 I guess, there could be graph of the senses. If two elements have a link - they're have similar sense.   
 Same graph we'd use to our sorting, that now more seems at "choosing" elements to show.   
