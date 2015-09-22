@@ -46,8 +46,8 @@ There'll be our word's spelling. (Yeah, we could easily use String for it, simpl
 
 -We have "Words" class, that'll containing our words :D    
 In ideal, that'd collection, but I don't know how to realize it yet. So, there'll be not really elegant way, but, we have what we have :smile: :
-Our class Words containing collection, there we'll be storing our words and their translations (more than one) - that's `LinkedHashMap<Word, ArrayList<Word>>`
-Whore First - our source word. Arr, how there's many "word" words
+Our class Words containing collection, there we'll be storing our words and their translations (more than one) - that's `LinkedHashMap<Word, ArrayList<Word>>`   
+Where First - our source word. Arr, how there's many "word" words   
 and second - the collection of all its translations 
 
    
